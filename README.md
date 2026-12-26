@@ -2,7 +2,7 @@
 
 Some files are the same in every project: how to report a problem, how to help, how to behave. GitHub looks for them in the repository itself first. If one is missing there, it shows the file from here.
 
-Maintained by [Vladyslav Prytula](https://vladyslav-prytula.github.io/).
+I'm [Vladyslav Prytula](https://vladyslav-prytula.github.io/), a product engineer and React Native developer in Bratislava. This repository holds only these files. What I built is on [my GitHub profile](https://github.com/vladyslav-prytula).
 
 ## What is here
 
@@ -18,7 +18,7 @@ A license is not shared this way. Every repository needs its own `LICENSE` file.
 
 ## How a repository gets its own version
 
-Run this in the folder of the repository. It copies one file:
+There is nothing to install. Run this in the folder of the repository, and it copies one file:
 
 ```sh
 mkdir -p .github
